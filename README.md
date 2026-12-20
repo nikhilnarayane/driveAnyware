@@ -5,6 +5,7 @@ Responsive Next.js + Tailwind frontend, Express/MongoDB API, and Capacitor confi
 ## API structure
 
 The backend is organized into layers under `api/`:
+
 - `controllers/` - translate HTTP requests and responses
 - `middleware/` - authentication, authorization, rate limiting, and error handling
 - `config/` - database and application configuration
