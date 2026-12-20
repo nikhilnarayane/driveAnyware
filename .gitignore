@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.development
+
+# Next.js
+web/.next/
+web/out/
+
+# Build files
+dist/
+build/
+
+# Capacitor
+web/android/.gradle/
+web/android/app/build/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
