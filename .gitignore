@@ -1,23 +1,24 @@
 # Dependencies
 node_modules/
 
-# Environment files
+# Environment variables
 .env
-.env.local
-.env.production
-.env.development
+.env.*
+!.env.example
 
-# Next.js
+# Frontend
 web/.next/
 web/out/
+web/build/
 
-# Build files
-dist/
-build/
+# Backend
+api/dist/
+api/build/
 
-# Capacitor
-web/android/.gradle/
-web/android/app/build/
+# Android build
+**/.gradle/
+**/build/
+**/captures/
 
 # Logs
 *.log
