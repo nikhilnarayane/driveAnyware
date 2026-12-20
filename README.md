@@ -41,10 +41,13 @@ API environment values:
 - `WEB_ORIGIN` - comma-separated allowed web origins; for production, include `https://driveanyware-virid.vercel.app`
 - `ADMIN_EMAIL` / `ADMIN_PASSWORD` - initial superadmin credentials
 
+
+
 ## Android build
 Install Android Studio with the Android SDK, then start the API and MongoDB. In PowerShell:
 
 ```powershell
+
 cd "web"
 $env:NEXT_PUBLIC_API_URL = "http://10.0.2.2:4000"
 npm run build
