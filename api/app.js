@@ -16,6 +16,7 @@ export function createApp() {
   const allowedOrigins = [
     "http://localhost:3000",
     "http://localhost:3001",
+    "https://driveanyware-virid.vercel.app",
     "https://localhost",
     "capacitor://localhost",
     "http://192.168.1.10:3000",
