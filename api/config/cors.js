@@ -1,3 +1,9 @@
+// export function getAllowedOrigins() {
+//   return (process.env.WEB_ORIGIN || "http://localhost:3000").split(",");
+// }
 export function getAllowedOrigins() {
-  return (process.env.WEB_ORIGIN || "http://localhost:3000").split(",");
+  return (process.env.WEB_ORIGIN || "http://localhost:3000")
+    .split(",")
+    .map(origin => origin.trim())
+    .filter(Boolean);
 }
