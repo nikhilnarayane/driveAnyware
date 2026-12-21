@@ -49,14 +49,14 @@ Install Android Studio with the Android SDK, then start the API and MongoDB. In 
 ```powershell
 
 cd "web"
-$env:NEXT_PUBLIC_API_URL = "http://10.0.2.2:4000"
+$env:NEXT_PUBLIC_API_URL = "https://driveanyware-api.onrender.com"
 npm run build
 npx cap add android # first time only
 npx cap sync android
 npx cap open android
 ```
 
-`10.0.2.2` lets the Android emulator reach the API on the development computer. For a physical phone on the same Wi-Fi network, set `NEXT_PUBLIC_API_URL` to the computer's LAN IP and add that IP to `web/android/app/src/main/res/xml/network_security_config.xml`. Allow the API port through the computer's firewall. For production, use a public HTTPS API URL and set the Render `WEB_ORIGIN` environment variable to `https://driveanyware-virid.vercel.app`. After changing the web app, rebuild and run `npx cap sync android` before building/running again in Android Studio. The Android project is in `web/android`.
+The Capacitor Android app is loaded from an HTTPS origin, so its API must also use HTTPS; HTTP API URLs are redirected to the deployed HTTPS API. This avoids Android WebView mixed-content blocks. Use a public HTTPS API URL for both emulators and physical phones. For production, set the Render `WEB_ORIGIN` environment variable to `https://driveanyware-virid.vercel.app`. After changing the web app, rebuild and run `npx cap sync android` before building/running again in Android Studio. The Android project is in `web/android`.
 
 ## iOS build
 In `web`, set `NEXT_PUBLIC_API_URL` to a public HTTPS backend URL before building, then run `npm run build`, `npx cap add ios` (first time only), `npx cap sync ios`, and `npx cap open ios`. iOS builds require macOS and Xcode.
